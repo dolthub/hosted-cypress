@@ -16,7 +16,7 @@
     "prettier:fix": "prettier --write 'cypress/**/*.{ts,js}'"
   },
   "dependencies": {
-    "cypress": "^16.2.1",
+    "cypress": "^16.4.0",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
