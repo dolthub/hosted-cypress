@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "cypress": "^16.4.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
     "@babel/cli": "^8.1.4",
